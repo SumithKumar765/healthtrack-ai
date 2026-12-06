@@ -1,0 +1,901 @@
+symptoms,condition
+"sore throat, nasal congestion, sneezing, runny nose",Common Cold
+"nasal congestion, mild cough, sneezing, sore throat, mild headache",Common Cold
+"nasal congestion, sneezing, diarrhea",Common Cold
+"chest tightness, shortness of breath, wheezing, dry cough",Asthma Flare-Up
+"nausea, vomiting, dehydration",Viral Gastroenteritis
+"skin redness, skin rash",Contact Dermatitis
+"skin rash, itchy skin",Contact Dermatitis
+"heartburn, chest burning",Acid Reflux (GERD)
+"persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"shortness of breath, chest tightness, dry cough, wheezing, fatigue",Asthma Flare-Up
+"body aches, dull headache, scalp tenderness",Tension Headache
+"vomiting, nausea",Viral Gastroenteritis
+"pale skin, weakness, dizziness",Iron Deficiency Anemia
+"wheezing, chest tightness, shortness of breath, dry cough",Asthma Flare-Up
+"facial pain, thick nasal discharge, chills, sinus pressure, mild fever, nasal congestion, reduced sense of smell",Acute Sinusitis
+"dry mouth, dizziness, weakness, excessive thirst",Dehydration
+"chest discomfort, high fever, shortness of breath, mucus production, persistent cough",Acute Bronchitis
+"mucus production, wheezing, persistent cough, chest discomfort, skin redness, shortness of breath",Acute Bronchitis
+"chest tightness, shortness of breath, rapid breathing",Asthma Flare-Up
+"watery eyes, fatigue, nasal congestion, sneezing, runny nose, sore throat, itchy eyes",Allergic Rhinitis
+"severe sore throat, painful swallowing, fatigue, loss of appetite",Strep Throat
+"blurred vision, fatigue, sensitivity to sound, nausea, throbbing headache",Migraine
+"nasal congestion, watery eyes, runny nose, sneezing",Allergic Rhinitis
+"mucus production, chest discomfort, throbbing headache",Acute Bronchitis
+"cold hands and feet, chronic fatigue, weakness, dizziness, mild headache",Iron Deficiency Anemia
+"sneezing, nasal congestion, runny nose, mild headache",Common Cold
+"wheezing, chest tightness, rapid breathing, shortness of breath, fatigue, dry cough",Asthma Flare-Up
+"itchy skin, skin rash",Contact Dermatitis
+"shortness of breath, dizziness, weakness, difficulty concentrating, chronic fatigue, pale skin",Iron Deficiency Anemia
+"heartburn, itchy eyes, chest burning",Acid Reflux (GERD)
+"nausea, runny nose, fatigue, watery eyes, itchy throat, itchy eyes",Allergic Rhinitis
+"postnasal drip, cloudy urine, frequent urination, pelvic pain, burning urination, mild fever",Urinary Tract Infection
+"rapid breathing, dizziness, throbbing headache, nausea, fatigue",Migraine
+"itchy skin, skin swelling, skin redness, vomiting",Contact Dermatitis
+"scalp tenderness, dull headache, neck stiffness",Tension Headache
+"painful swallowing, swollen lymph nodes, fatigue, severe sore throat, fever",Strep Throat
+"dark urine, dizziness, reduced urination, excessive thirst, dry mouth, fatigue",Dehydration
+"mucus production, loss of appetite, diarrhea, abdominal cramps",Viral Gastroenteritis
+"shortness of breath, chest discomfort, mucus production, mild fever",Acute Bronchitis
+"mild fever, abdominal cramps, vomiting, fatigue, nausea, diarrhea",Viral Gastroenteritis
+"swollen lymph nodes, severe sore throat, nausea, painful swallowing, fever, itchy throat",Strep Throat
+"mild fever, mucus production, wheezing, persistent cough, chest discomfort",Acute Bronchitis
+"itchy skin, skin swelling, skin rash, skin redness",Contact Dermatitis
+"vomiting, nausea, abdominal cramps, diarrhea",Viral Gastroenteritis
+"fatigue, wheezing, shortness of breath, chest tightness",Asthma Flare-Up
+"shoulder tension, scalp tenderness, dull headache, neck stiffness, difficulty concentrating",Tension Headache
+"heartburn, acid regurgitation, dry cough, chest burning, sour taste",Acid Reflux (GERD)
+"nausea, diarrhea, vomiting, abdominal cramps",Viral Gastroenteritis
+"postnasal drip, watery eyes, itchy eyes",Allergic Rhinitis
+"nausea, severe sore throat, fatigue, fever, painful swallowing",Strep Throat
+"skin rash, chest tightness, skin redness, itchy skin",Contact Dermatitis
+"frequent urination, pelvic pain, urgency to urinate",Urinary Tract Infection
+"throbbing headache, nausea",Migraine
+"dehydration, abdominal cramps, vomiting, loss of appetite",Viral Gastroenteritis
+"itchy throat, runny nose, sneezing, watery eyes, itchy eyes, fatigue",Allergic Rhinitis
+"bloating, nasal congestion, sore throat, runny nose",Common Cold
+"sneezing, sore throat, mild headache, mild cough",Common Cold
+"reduced urination, mucus production, persistent cough, chest discomfort",Acute Bronchitis
+"fatigue, high fever, body aches, sore throat",Seasonal Influenza
+"fatigue, chills, high fever, body aches",Seasonal Influenza
+"nausea, fever, severe sore throat, swollen lymph nodes, painful swallowing, fatigue",Strep Throat
+"sneezing, runny nose, fatigue",Common Cold
+"sneezing, runny nose, nasal congestion, sore throat",Common Cold
+"itchy skin, skin redness",Contact Dermatitis
+"watery eyes, itchy eyes, sneezing",Allergic Rhinitis
+"skin swelling, skin rash, skin redness, burning skin, itchy skin",Contact Dermatitis
+"chills, body aches",Seasonal Influenza
+"mild fever, burning urination, pelvic pain, sneezing, frequent urination",Urinary Tract Infection
+"painful swallowing, severe sore throat, fever, swollen lymph nodes",Strep Throat
+"abdominal cramps, fatigue, dehydration, diarrhea",Viral Gastroenteritis
+"postnasal drip, nasal congestion, sneezing, sinus pressure, facial pain",Acute Sinusitis
+"skin rash, skin redness, itchy skin, dry patches",Contact Dermatitis
+"runny nose, itchy eyes, watery eyes, sneezing",Allergic Rhinitis
+"dry patches, skin redness, skin rash, skin swelling",Contact Dermatitis
+"heartburn, acid regurgitation, chest burning, painful swallowing",Acid Reflux (GERD)
+"shortness of breath, rapid breathing, fatigue, dry cough, wheezing",Asthma Flare-Up
+"swollen lymph nodes, nausea, headache, fever",Strep Throat
+"chronic fatigue, dizziness, difficulty sleeping, weakness, pale skin",Iron Deficiency Anemia
+"itchy skin, burning skin, skin redness, skin rash",Contact Dermatitis
+"dry mouth, dark urine, dizziness, dry patches",Dehydration
+"throbbing headache, nausea, dizziness, sensitivity to light",Migraine
+"dry cough, wheezing, chest tightness, rapid breathing, shortness of breath, difficulty sleeping",Asthma Flare-Up
+"itchy throat, runny nose, watery eyes, fatigue, itchy eyes",Allergic Rhinitis
+"skin redness, skin rash, itchy skin",Contact Dermatitis
+"itchy skin, burning skin, skin rash, skin redness",Contact Dermatitis
+"watery eyes, sneezing, postnasal drip, runny nose, itchy eyes",Allergic Rhinitis
+"throbbing headache, sensitivity to light, nausea",Migraine
+"itchy skin, skin redness, skin rash",Contact Dermatitis
+"skin redness, burning skin, dry patches, skin rash",Contact Dermatitis
+"headache, dizziness, chronic fatigue, weakness, shoulder tension, difficulty concentrating",Iron Deficiency Anemia
+"itchy eyes, fatigue, runny nose, watery eyes, itchy throat",Allergic Rhinitis
+"fatigue, body aches, sore throat, weakness, high fever, chills",Seasonal Influenza
+"chronic fatigue, pale skin, dizziness, weakness",Iron Deficiency Anemia
+"heartburn, chest burning, acid regurgitation, mild fever",Acid Reflux (GERD)
+"skin redness, itchy skin, skin rash",Contact Dermatitis
+"watery eyes, runny nose, itchy eyes, sneezing",Allergic Rhinitis
+"acid regurgitation, heartburn, chest burning, sour taste",Acid Reflux (GERD)
+"postnasal drip, thick nasal discharge, sinus pressure, facial pain, reduced sense of smell, nasal congestion",Acute Sinusitis
+"fatigue, pelvic pain, burning urination, frequent urination",Urinary Tract Infection
+"itchy throat, sneezing, runny nose, itchy eyes",Allergic Rhinitis
+"dry cough, chest tightness, difficulty sleeping",Asthma Flare-Up
+"itchy throat, body aches, high fever, chills, fatigue",Seasonal Influenza
+"throbbing headache, sensitivity to light, nausea",Migraine
+"wheezing, shortness of breath, rapid breathing, chest tightness",Asthma Flare-Up
+"acid regurgitation, heartburn, dry cough, sour taste",Acid Reflux (GERD)
+"skin rash, itchy skin, skin redness, burning skin",Contact Dermatitis
+"frequent urination, mild fever, pelvic pain, burning urination",Urinary Tract Infection
+"sinus pressure, postnasal drip, nasal congestion",Acute Sinusitis
+"burning skin, itchy skin, skin redness, dry patches",Contact Dermatitis
+"mucus production, chest discomfort, fatigue, persistent cough",Acute Bronchitis
+"nasal congestion, postnasal drip, thick nasal discharge",Acute Sinusitis
+"dizziness, nausea, sensitivity to light",Migraine
+"shortness of breath, difficulty sleeping, dry cough, wheezing",Asthma Flare-Up
+"chest tightness, fatigue, rapid breathing, wheezing",Asthma Flare-Up
+"persistent cough, chest discomfort, mucus production",Acute Bronchitis
+"abdominal cramps, loss of appetite, nausea, vomiting",Viral Gastroenteritis
+"runny nose, cloudy urine, itchy eyes, fatigue, sneezing, watery eyes",Allergic Rhinitis
+"pelvic pain, frequent urination, urgency to urinate",Urinary Tract Infection
+"mild fever, dehydration, vomiting, nausea",Viral Gastroenteritis
+"fatigue, neck stiffness, scalp tenderness, dull headache",Tension Headache
+"skin redness, itchy skin",Contact Dermatitis
+"sour taste, bloating, runny nose, acid regurgitation, heartburn",Acid Reflux (GERD)
+"skin rash, itchy skin, dry patches, skin swelling, skin redness",Contact Dermatitis
+"shortness of breath, chest tightness, wheezing, dry cough, rapid breathing",Asthma Flare-Up
+"itchy skin, headache, dizziness, chronic fatigue, pale skin",Iron Deficiency Anemia
+"headache, fever, severe sore throat, swollen lymph nodes",Strep Throat
+"acid regurgitation, chest burning, dry cough",Acid Reflux (GERD)
+"sensitivity to light, throbbing headache, fatigue, nausea",Migraine
+"neck stiffness, scalp tenderness, dull headache",Tension Headache
+"nasal congestion, mild cough, runny nose, sneezing, sore throat",Common Cold
+"severe sore throat, swollen lymph nodes",Strep Throat
+"chills, fatigue, sore throat, high fever",Seasonal Influenza
+"sore throat, runny nose, nasal congestion, sneezing",Common Cold
+"persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"mild fever, frequent urination, cloudy urine, burning urination",Urinary Tract Infection
+"itchy eyes, runny nose, nasal congestion",Allergic Rhinitis
+"neck stiffness, dull headache, difficulty concentrating",Tension Headache
+"vomiting, fatigue, abdominal cramps",Viral Gastroenteritis
+"mild fever, nausea, dehydration, abdominal cramps",Viral Gastroenteritis
+"weakness, dizziness, pale skin, shortness of breath, chronic fatigue",Iron Deficiency Anemia
+"throbbing headache, nausea, sensitivity to light, blurred vision, fatigue",Migraine
+"mucus production, facial pain, mild fever, chest discomfort, wheezing",Acute Bronchitis
+"runny nose, sneezing, fatigue, watery eyes, itchy eyes, headache",Allergic Rhinitis
+"chest tightness, difficulty sleeping, dry cough, wheezing, shortness of breath",Asthma Flare-Up
+"throbbing headache, nausea, dizziness, sensitivity to light",Migraine
+"thick nasal discharge, facial pain, mild fever, sinus pressure, nasal congestion",Acute Sinusitis
+"frequent urination, pelvic pain, mild fever, fatigue, burning urination",Urinary Tract Infection
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"chest discomfort, mild fever, persistent cough, fatigue, mild headache",Acute Bronchitis
+"painful swallowing, swollen lymph nodes, fever, severe sore throat, headache",Strep Throat
+"mild headache, cloudy urine, scalp tenderness, neck stiffness",Tension Headache
+"weakness, dark urine, excessive thirst, dry mouth, reduced urination, dizziness",Dehydration
+"neck stiffness, difficulty concentrating, dull headache, mild headache, scalp tenderness",Tension Headache
+"weakness, chills, headache, fatigue, body aches",Seasonal Influenza
+"thick nasal discharge, nasal congestion, difficulty concentrating, facial pain",Acute Sinusitis
+"chills, fatigue, body aches, high fever",Seasonal Influenza
+"runny nose, sore throat, sneezing, mild cough, nasal congestion",Common Cold
+"dull headache, scalp tenderness",Tension Headache
+"bloating, heartburn, chest burning",Acid Reflux (GERD)
+"fatigue, throbbing headache, nausea, sensitivity to light, blurred vision",Migraine
+"chest tightness, difficulty sleeping, wheezing, shortness of breath",Asthma Flare-Up
+"throbbing headache, nausea",Migraine
+"shortness of breath, wheezing, chest tightness",Asthma Flare-Up
+"urgency to urinate, burning urination, frequent urination, pelvic pain, dry cough",Urinary Tract Infection
+"wheezing, chest tightness, shortness of breath, dry cough",Asthma Flare-Up
+"chronic fatigue, pale skin, dizziness",Iron Deficiency Anemia
+"fever, nausea, painful swallowing, swollen lymph nodes, headache",Strep Throat
+"fatigue, high fever, body aches, chills",Seasonal Influenza
+"nasal congestion, facial pain, headache, sinus pressure, thick nasal discharge, postnasal drip",Acute Sinusitis
+"excessive thirst, dark urine, dry mouth, dizziness",Dehydration
+"chest tightness, dry cough, difficulty sleeping, shortness of breath, wheezing, fatigue",Asthma Flare-Up
+"chest burning, acid regurgitation, dry cough, heartburn",Acid Reflux (GERD)
+"chronic fatigue, dizziness, pale skin, difficulty concentrating",Iron Deficiency Anemia
+"difficulty concentrating, fatigue, scalp tenderness, neck stiffness, dull headache",Tension Headache
+"facial pain, sinus pressure, nasal congestion, thick nasal discharge",Acute Sinusitis
+"sour taste, acid regurgitation, dry cough, heartburn, chest burning",Acid Reflux (GERD)
+"dizziness, cold hands and feet, chronic fatigue, difficulty concentrating, weakness",Iron Deficiency Anemia
+"facial pain, thick nasal discharge, nasal congestion",Acute Sinusitis
+"burning urination, fatigue, mild fever, frequent urination, pelvic pain",Urinary Tract Infection
+"diarrhea, nausea, abdominal cramps, vomiting, loss of appetite",Viral Gastroenteritis
+"pale skin, weakness, headache",Iron Deficiency Anemia
+"chest tightness, wheezing, shortness of breath, rapid breathing",Asthma Flare-Up
+"chest burning, acid regurgitation",Acid Reflux (GERD)
+"frequent urination, high fever, burning urination, pelvic pain",Urinary Tract Infection
+"body aches, fatigue",Seasonal Influenza
+"facial pain, thick nasal discharge, sinus pressure",Acute Sinusitis
+"skin redness, skin rash, itchy skin, burning skin",Contact Dermatitis
+"runny nose, itchy eyes, sneezing",Allergic Rhinitis
+"sinus pressure, facial pain, thick nasal discharge, reduced sense of smell",Acute Sinusitis
+"fever, fatigue, painful swallowing, swollen lymph nodes",Strep Throat
+"scalp tenderness, dull headache, mild headache, difficulty concentrating",Tension Headache
+"fatigue, chills, sore throat",Seasonal Influenza
+"mild headache, runny nose, nasal congestion, sore throat, sneezing",Common Cold
+"burning urination, frequent urination",Urinary Tract Infection
+"mild fever, sinus pressure, facial pain, thick nasal discharge, nasal congestion",Acute Sinusitis
+"sneezing, fatigue, mild cough, nasal congestion",Common Cold
+"frequent urination, fatigue, pelvic pain, urgency to urinate",Urinary Tract Infection
+"nausea, diarrhea",Viral Gastroenteritis
+"burning urination, pelvic pain, frequent urination, cloudy urine, fatigue",Urinary Tract Infection
+"watery eyes, mild headache, chest tightness, nasal congestion, sore throat",Common Cold
+"itchy throat, itchy eyes, sneezing, fatigue, runny nose, watery eyes",Allergic Rhinitis
+"fever, severe sore throat",Strep Throat
+"neck stiffness, scalp tenderness, dull headache",Tension Headache
+"watery eyes, runny nose",Allergic Rhinitis
+"vomiting, thick nasal discharge, nausea, abdominal cramps, fatigue, mild fever, diarrhea",Viral Gastroenteritis
+"fatigue, sensitivity to light, blurred vision, throbbing headache",Migraine
+"vomiting, diarrhea, nausea, abdominal cramps, mild fever, dehydration",Viral Gastroenteritis
+"chronic fatigue, dizziness, pale skin, difficulty concentrating, headache",Iron Deficiency Anemia
+"skin redness, dry patches, skin rash, itchy skin",Contact Dermatitis
+"dry cough, chills, body aches",Seasonal Influenza
+"skin redness, skin rash, skin swelling",Contact Dermatitis
+"pale skin, headache, chronic fatigue, cold hands and feet",Iron Deficiency Anemia
+"bloating, chest burning, dry cough, acid regurgitation, heartburn",Acid Reflux (GERD)
+"reduced sense of smell, nasal congestion, thick nasal discharge",Acute Sinusitis
+"dry mouth, dizziness, dark urine, excessive thirst",Dehydration
+"nausea, loss of appetite, vomiting",Viral Gastroenteritis
+"fever, loss of appetite, severe sore throat, painful swallowing, nausea, swollen lymph nodes",Strep Throat
+"mild fever, thick nasal discharge, facial pain",Acute Sinusitis
+"burning urination, mild headache, cloudy urine, frequent urination",Urinary Tract Infection
+"fatigue, diarrhea, nausea, abdominal cramps",Viral Gastroenteritis
+"headache, facial pain, nasal congestion, mild fever, sinus pressure",Acute Sinusitis
+"chest burning, heartburn",Acid Reflux (GERD)
+"heartburn, chest burning",Acid Reflux (GERD)
+"bloating, chest burning, heartburn, dry cough",Acid Reflux (GERD)
+"fatigue, shortness of breath, chest discomfort, persistent cough",Acute Bronchitis
+"dull headache, scalp tenderness, mild headache, shoulder tension",Tension Headache
+"loss of appetite, diarrhea, dehydration, vomiting",Viral Gastroenteritis
+"fever, swollen lymph nodes, painful swallowing",Strep Throat
+"dizziness, sensitivity to sound, throbbing headache, sensitivity to light",Migraine
+"dizziness, weakness",Iron Deficiency Anemia
+"loss of appetite, fever, severe sore throat, swollen lymph nodes, painful swallowing, nausea",Strep Throat
+"skin rash, burning skin, skin swelling, itchy skin",Contact Dermatitis
+"wheezing, dry cough",Asthma Flare-Up
+"fatigue, dry cough, chills, body aches, high fever",Seasonal Influenza
+"fatigue, sensitivity to sound, sensitivity to light, throbbing headache, nausea",Migraine
+"blurred vision, fatigue, nausea, throbbing headache, sensitivity to light",Migraine
+"weakness, dizziness, dry mouth",Dehydration
+"sinus pressure, reduced sense of smell, nasal congestion",Acute Sinusitis
+"fatigue, runny nose, sneezing, itchy eyes",Allergic Rhinitis
+"high fever, thick nasal discharge, facial pain, sinus pressure, postnasal drip, headache",Acute Sinusitis
+"nasal congestion, mild headache, watery eyes, sore throat",Common Cold
+"persistent cough, wheezing, chest discomfort, mucus production",Acute Bronchitis
+"headache, difficulty concentrating, weakness, chronic fatigue, dizziness, pale skin",Iron Deficiency Anemia
+"itchy eyes, postnasal drip, reduced sense of smell, sneezing, watery eyes, runny nose, nasal congestion",Allergic Rhinitis
+"weakness, dry mouth, dizziness, headache, dark urine",Dehydration
+"watery eyes, dull headache, neck stiffness, scalp tenderness",Tension Headache
+"body aches, high fever, dry cough",Seasonal Influenza
+"weakness, chills, fatigue",Seasonal Influenza
+"sneezing, itchy eyes, nasal congestion, runny nose, watery eyes, sore throat, postnasal drip",Allergic Rhinitis
+"sinus pressure, nasal congestion, facial pain, thick nasal discharge",Acute Sinusitis
+"high fever, swollen lymph nodes, painful swallowing, fever",Strep Throat
+"itchy skin, fatigue, skin rash, skin redness",Contact Dermatitis
+"painful swallowing, swollen lymph nodes, loss of appetite",Strep Throat
+"reduced urination, dry mouth, excessive thirst, headache, dark urine, watery eyes, dizziness",Dehydration
+"shoulder tension, neck stiffness, difficulty concentrating, scalp tenderness",Tension Headache
+"runny nose, sneezing, nasal congestion",Common Cold
+"high fever, chills",Seasonal Influenza
+"chills, fatigue, body aches, high fever",Seasonal Influenza
+"chills, body aches, sore throat, fatigue, high fever",Seasonal Influenza
+"acid regurgitation, excessive thirst, dark urine, fatigue, dizziness, dry mouth",Dehydration
+"wheezing, dry cough, rapid breathing",Asthma Flare-Up
+"fatigue, shortness of breath, chest tightness, difficulty sleeping",Asthma Flare-Up
+"throbbing headache, sensitivity to light, dizziness, sensitivity to sound, nausea",Migraine
+"dizziness, difficulty concentrating, pale skin, chronic fatigue",Iron Deficiency Anemia
+"dark urine, excessive thirst",Dehydration
+"chest discomfort, wheezing, persistent cough, shortness of breath, mucus production",Acute Bronchitis
+"mild fever, cloudy urine, frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"weakness, chronic fatigue, headache",Iron Deficiency Anemia
+"fatigue, shortness of breath, chest tightness",Asthma Flare-Up
+"acid regurgitation, cold hands and feet, chest burning, heartburn",Acid Reflux (GERD)
+"shortness of breath, wheezing",Asthma Flare-Up
+"nasal congestion, sore throat",Common Cold
+"skin redness, skin rash, itchy skin",Contact Dermatitis
+"blurred vision, sensitivity to light, throbbing headache, sensitivity to sound",Migraine
+"body aches, chills, weakness, fatigue, high fever",Seasonal Influenza
+"painful swallowing, fever, severe sore throat, swollen lymph nodes, loss of appetite, headache",Strep Throat
+"dark urine, weakness, dry mouth, dizziness, excessive thirst",Dehydration
+"dry mouth, dizziness, headache, dark urine, fatigue",Dehydration
+"chronic fatigue, pale skin, dizziness, weakness, shortness of breath",Iron Deficiency Anemia
+"skin rash, burning skin, dry patches, skin redness, itchy skin",Contact Dermatitis
+"excessive thirst, dizziness",Dehydration
+"neck stiffness, shoulder tension, dull headache, scalp tenderness",Tension Headache
+"difficulty sleeping, frequent urination, wheezing, chest tightness, rapid breathing",Asthma Flare-Up
+"wheezing, mucus production, fatigue, persistent cough",Acute Bronchitis
+"pale skin, dizziness, cold hands and feet, chronic fatigue",Iron Deficiency Anemia
+"vomiting, abdominal cramps, sneezing, diarrhea",Viral Gastroenteritis
+"weakness, high fever, chills, sore throat",Seasonal Influenza
+"excessive thirst, dark urine, dry mouth",Dehydration
+"dizziness, excessive thirst, dry mouth, dark urine, fatigue",Dehydration
+"scalp tenderness, dull headache, neck stiffness, fatigue",Tension Headache
+"nausea, throbbing headache, wheezing, sensitivity to light",Migraine
+"dull headache, fatigue, scalp tenderness, neck stiffness",Tension Headache
+"abdominal cramps, nausea, diarrhea, mild fever, dehydration",Viral Gastroenteritis
+"shortness of breath, pale skin, chronic fatigue, weakness, headache",Iron Deficiency Anemia
+"itchy eyes, itchy throat, sneezing, nasal congestion, watery eyes",Allergic Rhinitis
+"heartburn, chest burning, sour taste",Acid Reflux (GERD)
+"bloating, chest burning, acid regurgitation, sour taste",Acid Reflux (GERD)
+"sore throat, nasal congestion, sneezing, runny nose, cold hands and feet",Common Cold
+"chest tightness, shortness of breath, dry cough",Asthma Flare-Up
+"burning skin, mild fever, vomiting, nausea",Viral Gastroenteritis
+"blurred vision, throbbing headache, nausea, sensitivity to light, fatigue",Migraine
+"chest tightness, acid regurgitation, difficulty sleeping, shortness of breath, wheezing, rapid breathing",Asthma Flare-Up
+"mucus production, persistent cough",Acute Bronchitis
+"watery eyes, sneezing, itchy eyes",Allergic Rhinitis
+"dry mouth, headache, dizziness",Dehydration
+"swollen lymph nodes, headache, severe sore throat, nausea",Strep Throat
+"cloudy urine, frequent urination, burning urination, pelvic pain",Urinary Tract Infection
+"rapid breathing, shortness of breath, dry cough, wheezing",Asthma Flare-Up
+"facial pain, nasal congestion, thick nasal discharge",Acute Sinusitis
+"runny nose, nasal congestion, watery eyes, sneezing, sore throat",Common Cold
+"severe sore throat, loss of appetite, headache, swollen lymph nodes, fever",Strep Throat
+"sensitivity to sound, fatigue, nausea, sensitivity to light",Migraine
+"painful swallowing, swollen lymph nodes, fever",Strep Throat
+"dizziness, dry cough, shortness of breath",Asthma Flare-Up
+"sinus pressure, thick nasal discharge, headache, mild fever, facial pain, nasal congestion",Acute Sinusitis
+"chronic fatigue, dizziness, headache, weakness, pale skin",Iron Deficiency Anemia
+"runny nose, pale skin, chronic fatigue, cold hands and feet, weakness, dizziness",Iron Deficiency Anemia
+"itchy eyes, runny nose, itchy throat",Allergic Rhinitis
+"scalp tenderness, neck stiffness, dull headache",Tension Headache
+"headache, chronic fatigue, dizziness, weakness",Iron Deficiency Anemia
+"dry cough, heartburn, bloating, acid regurgitation, chest burning",Acid Reflux (GERD)
+"sneezing, nasal congestion, fatigue",Common Cold
+"heartburn, chest burning, bloating, acid regurgitation",Acid Reflux (GERD)
+"runny nose, watery eyes, sneezing",Allergic Rhinitis
+"high fever, body aches, fatigue",Seasonal Influenza
+"fatigue, nausea, dizziness, sensitivity to light, throbbing headache",Migraine
+"fatigue, nasal congestion, runny nose, sore throat, watery eyes, sneezing",Common Cold
+"watery eyes, fatigue, runny nose, nasal congestion",Allergic Rhinitis
+"pelvic pain, frequent urination, burning urination, urgency to urinate",Urinary Tract Infection
+"itchy eyes, watery eyes",Allergic Rhinitis
+"pale skin, difficulty concentrating, dizziness, chronic fatigue, headache, weakness",Iron Deficiency Anemia
+"skin redness, itchy skin, skin rash",Contact Dermatitis
+"severe sore throat, swollen lymph nodes, fever, headache, painful swallowing",Strep Throat
+"nausea, sensitivity to sound, throbbing headache, blurred vision",Migraine
+"high fever, chills, dry cough, body aches",Seasonal Influenza
+"skin redness, skin rash, burning skin, body aches, itchy skin",Contact Dermatitis
+"dark urine, fever, dry mouth",Dehydration
+"sensitivity to light, nausea, throbbing headache, dizziness",Migraine
+"nausea, loss of appetite, vomiting, diarrhea",Viral Gastroenteritis
+"dizziness, dry mouth, excessive thirst",Dehydration
+"scalp tenderness, neck stiffness",Tension Headache
+"mild headache, sore throat, nasal congestion, sneezing, watery eyes",Common Cold
+"excessive thirst, dizziness, dry mouth, dark urine",Dehydration
+"fever, painful swallowing, fatigue, severe sore throat, swollen lymph nodes",Strep Throat
+"high fever, body aches, sore throat, fatigue, chills, weakness",Seasonal Influenza
+"painful swallowing, chest discomfort, persistent cough, mucus production",Acute Bronchitis
+"dizziness, throbbing headache, sensitivity to light, nausea",Migraine
+"cold hands and feet, pale skin, difficulty concentrating, dizziness",Iron Deficiency Anemia
+"watery eyes, sneezing, itchy eyes, runny nose, postnasal drip",Allergic Rhinitis
+"dark urine, headache, reduced urination, excessive thirst",Dehydration
+"runny nose, sneezing, itchy eyes, cloudy urine, nasal congestion, watery eyes, fatigue",Allergic Rhinitis
+"vomiting, diarrhea, abdominal cramps",Viral Gastroenteritis
+"neck stiffness, scalp tenderness, fatigue, dull headache",Tension Headache
+"body aches, headache, mild fever, dry cough, fatigue, chills",Seasonal Influenza
+"dull headache, scalp tenderness, neck stiffness, mild headache",Tension Headache
+"itchy eyes, watery eyes, fatigue, itchy throat",Allergic Rhinitis
+"chest discomfort, fatigue, persistent cough, mucus production, shortness of breath",Acute Bronchitis
+"throbbing headache, blurred vision, fatigue, sensitivity to light",Migraine
+"reduced sense of smell, dizziness, headache, weakness",Iron Deficiency Anemia
+"sour taste, heartburn, acid regurgitation, chest burning",Acid Reflux (GERD)
+"body aches, sore throat, chills, high fever, fatigue, weakness",Seasonal Influenza
+"headache, dark urine, dry mouth",Dehydration
+"shortness of breath, dry cough, chest tightness",Asthma Flare-Up
+"pelvic pain, mild fever, burning urination, urgency to urinate",Urinary Tract Infection
+"mucus production, chest discomfort",Acute Bronchitis
+"nausea, vomiting, fatigue",Viral Gastroenteritis
+"headache, swollen lymph nodes, painful swallowing, loss of appetite",Strep Throat
+"difficulty sleeping, dry cough, fatigue, chest tightness",Asthma Flare-Up
+"nausea, abdominal cramps, vomiting, diarrhea",Viral Gastroenteritis
+"skin rash, dry patches, skin redness, itchy skin, burning skin",Contact Dermatitis
+"excessive thirst, weakness, headache, dizziness",Dehydration
+"severe sore throat, chest burning, fever, fatigue",Strep Throat
+"dizziness, dry mouth, dark urine",Dehydration
+"itchy skin, skin redness",Contact Dermatitis
+"dizziness, dry mouth",Dehydration
+"sour taste, heartburn, chest burning, bloating, acid regurgitation",Acid Reflux (GERD)
+"sensitivity to light, throbbing headache, nausea",Migraine
+"mild headache, nasal congestion, sneezing, runny nose",Common Cold
+"difficulty concentrating, dizziness, cold hands and feet, pale skin, chronic fatigue",Iron Deficiency Anemia
+"swollen lymph nodes, fatigue, loss of appetite, fever, painful swallowing",Strep Throat
+"mild fever, thick nasal discharge, frequent urination, cloudy urine, burning urination",Urinary Tract Infection
+"chest tightness, rapid breathing, shortness of breath, dry cough",Asthma Flare-Up
+"bloating, acid regurgitation, heartburn, painful swallowing, chest burning",Acid Reflux (GERD)
+"vomiting, diarrhea, mild fever, nausea, abdominal cramps",Viral Gastroenteritis
+"cloudy urine, frequent urination, burning urination, urgency to urinate, pelvic pain",Urinary Tract Infection
+"facial pain, sinus pressure, reduced sense of smell",Acute Sinusitis
+"dehydration, loss of appetite, nausea, abdominal cramps",Viral Gastroenteritis
+"swollen lymph nodes, fever, severe sore throat, nausea, loss of appetite, painful swallowing",Strep Throat
+"runny nose, sneezing",Common Cold
+"persistent cough, mucus production, fatigue",Acute Bronchitis
+"cold hands and feet, thick nasal discharge, reduced sense of smell, nasal congestion, facial pain",Acute Sinusitis
+"mild cough, mild headache, nasal congestion, runny nose, sore throat",Common Cold
+"throbbing headache, skin redness, sensitivity to light, nausea",Migraine
+"facial pain, thick nasal discharge, sinus pressure, nasal congestion",Acute Sinusitis
+"persistent cough, chest discomfort",Acute Bronchitis
+"fatigue, high fever, weakness, chest tightness, chills, sore throat, body aches",Seasonal Influenza
+"headache, sinus pressure, nasal congestion, reduced sense of smell",Acute Sinusitis
+"neck stiffness, dull headache",Tension Headache
+"acid regurgitation, bloating, chest burning",Acid Reflux (GERD)
+"pelvic pain, frequent urination, mild fever, burning urination",Urinary Tract Infection
+"nasal congestion, thick nasal discharge, sinus pressure, facial pain",Acute Sinusitis
+"dry patches, burning skin, thick nasal discharge, skin redness, skin rash",Contact Dermatitis
+"burning urination, urgency to urinate, cloudy urine, pelvic pain",Urinary Tract Infection
+"scalp tenderness, neck stiffness",Tension Headache
+"mild headache, dull headache, neck stiffness, scalp tenderness",Tension Headache
+"nausea, vomiting",Viral Gastroenteritis
+"chest discomfort, mucus production",Acute Bronchitis
+"facial pain, nasal congestion",Acute Sinusitis
+"skin rash, dry patches, skin swelling, skin redness",Contact Dermatitis
+"itchy eyes, fatigue, sneezing, itchy throat, watery eyes, burning skin",Allergic Rhinitis
+"high fever, chills",Seasonal Influenza
+"persistent cough, chest discomfort",Acute Bronchitis
+"abdominal cramps, vomiting, nausea, diarrhea",Viral Gastroenteritis
+"chest burning, bloating, heartburn, acid regurgitation",Acid Reflux (GERD)
+"swollen lymph nodes, severe sore throat, fever",Strep Throat
+"scalp tenderness, neck stiffness, dull headache",Tension Headache
+"facial pain, thick nasal discharge",Acute Sinusitis
+"mild headache, dull headache, difficulty concentrating, scalp tenderness, neck stiffness",Tension Headache
+"pelvic pain, burning urination, frequent urination",Urinary Tract Infection
+"dry cough, wheezing, chest tightness, shortness of breath, rapid breathing",Asthma Flare-Up
+"severe sore throat, headache, fatigue, swollen lymph nodes",Strep Throat
+"wheezing, dry cough, chest tightness, fatigue, shortness of breath",Asthma Flare-Up
+"weakness, fatigue, dark urine, dizziness, excessive thirst",Dehydration
+"sore throat, runny nose",Common Cold
+"postnasal drip, facial pain, sinus pressure",Acute Sinusitis
+"itchy skin, skin swelling, skin redness",Contact Dermatitis
+"excessive thirst, dry mouth, dizziness, reduced urination, headache",Dehydration
+"chest discomfort, mucus production, persistent cough",Acute Bronchitis
+"dull headache, scalp tenderness, shoulder tension, fatigue",Tension Headache
+"sensitivity to light, blurred vision, throbbing headache, nausea, dizziness",Migraine
+"abdominal cramps, diarrhea, vomiting, nausea",Viral Gastroenteritis
+"sensitivity to sound, dizziness, throbbing headache, nausea",Migraine
+"weakness, chronic fatigue",Iron Deficiency Anemia
+"sinus pressure, facial pain",Acute Sinusitis
+"scalp tenderness, neck stiffness, dull headache",Tension Headache
+"frequent urination, cloudy urine, burning urination",Urinary Tract Infection
+"difficulty concentrating, scalp tenderness, dull headache, mild headache, neck stiffness",Tension Headache
+"dizziness, dry mouth, excessive thirst",Dehydration
+"itchy eyes, chest burning, bloating, sour taste, acid regurgitation, heartburn",Acid Reflux (GERD)
+"fever, swollen lymph nodes, severe sore throat",Strep Throat
+"dark urine, dry mouth, dizziness, headache, fatigue, excessive thirst",Dehydration
+"heartburn, acid regurgitation, chest burning, dry cough, painful swallowing",Acid Reflux (GERD)
+"mild fever, shortness of breath, persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"persistent cough, mild fever, mucus production, chest discomfort",Acute Bronchitis
+"itchy throat, runny nose, sneezing",Allergic Rhinitis
+"fatigue, pale skin, weakness, cold hands and feet",Iron Deficiency Anemia
+"shoulder tension, scalp tenderness, difficulty concentrating, dull headache, neck stiffness",Tension Headache
+"chest discomfort, fatigue, mild fever, persistent cough",Acute Bronchitis
+"painful swallowing, swollen lymph nodes, fever",Strep Throat
+"fatigue, diarrhea, abdominal cramps, nausea, loss of appetite, vomiting",Viral Gastroenteritis
+"chest tightness, dry cough, difficulty sleeping, wheezing, sensitivity to light",Asthma Flare-Up
+"dark urine, dry mouth, dizziness, reduced urination",Dehydration
+"dark urine, excessive thirst",Dehydration
+"loss of appetite, abdominal cramps, vomiting, nausea, diarrhea",Viral Gastroenteritis
+"itchy throat, runny nose, fatigue, itchy eyes, watery eyes, sneezing",Allergic Rhinitis
+"excessive thirst, dark urine, dizziness, dry mouth",Dehydration
+"sore throat, runny nose, mild cough, cloudy urine, nasal congestion",Common Cold
+"sneezing, dehydration, vomiting, diarrhea",Viral Gastroenteritis
+"cold hands and feet, pale skin, dizziness, chronic fatigue, weakness",Iron Deficiency Anemia
+"sore throat, sneezing",Common Cold
+"loss of appetite, abdominal cramps, vomiting, nausea",Viral Gastroenteritis
+"nasal congestion, mild cough, sore throat, watery eyes, runny nose",Common Cold
+"acid regurgitation, chest burning, heartburn",Acid Reflux (GERD)
+"sinus pressure, facial pain, thick nasal discharge",Acute Sinusitis
+"vomiting, diarrhea, nausea",Viral Gastroenteritis
+"excessive thirst, dizziness, dry mouth, dark urine",Dehydration
+"weakness, throbbing headache, dizziness, nausea, blurred vision, sensitivity to light",Migraine
+"postnasal drip, itchy eyes, watery eyes",Allergic Rhinitis
+"cold hands and feet, pale skin, weakness, shortness of breath, chronic fatigue",Iron Deficiency Anemia
+"pale skin, weakness, chronic fatigue",Iron Deficiency Anemia
+"mild cough, runny nose, sore throat, nasal congestion, fever",Common Cold
+"nausea, sensitivity to light, fatigue",Migraine
+"fatigue, headache, body aches, chills, high fever, sore throat",Seasonal Influenza
+"diarrhea, abdominal cramps",Viral Gastroenteritis
+"runny nose, sneezing, sore throat, nasal congestion",Common Cold
+"vomiting, nausea, diarrhea",Viral Gastroenteritis
+"skin redness, skin swelling, itchy skin, skin rash",Contact Dermatitis
+"acid regurgitation, chest burning, bloating",Acid Reflux (GERD)
+"pelvic pain, burning urination, urgency to urinate, frequent urination",Urinary Tract Infection
+"mild fever, persistent cough, chest discomfort",Acute Bronchitis
+"burning urination, mild fever, frequent urination, fatigue, pelvic pain",Urinary Tract Infection
+"sinus pressure, nasal congestion, mild fever",Acute Sinusitis
+"wheezing, mild fever, chest discomfort, persistent cough",Acute Bronchitis
+"nasal congestion, facial pain, thick nasal discharge",Acute Sinusitis
+"chronic fatigue, dizziness, pale skin, weakness, difficulty concentrating, painful swallowing",Iron Deficiency Anemia
+"pale skin, weakness, chronic fatigue, nasal congestion",Iron Deficiency Anemia
+"abdominal cramps, nausea, vomiting, diarrhea",Viral Gastroenteritis
+"persistent cough, chest discomfort, mucus production",Acute Bronchitis
+"throbbing headache, fatigue, sensitivity to light, nausea, swollen lymph nodes",Migraine
+"dry mouth, dark urine, excessive thirst",Dehydration
+"fatigue, severe sore throat, fever, swollen lymph nodes, painful swallowing",Strep Throat
+"diarrhea, abdominal cramps, nausea, mild fever, vomiting",Viral Gastroenteritis
+"dry cough, chest tightness, fatigue",Asthma Flare-Up
+"loss of appetite, diarrhea, fatigue, vomiting",Viral Gastroenteritis
+"runny nose, mild cough, mild headache, sore throat, weakness, nasal congestion",Common Cold
+"skin rash, itchy skin",Contact Dermatitis
+"wheezing, rapid breathing, chest tightness, shortness of breath",Asthma Flare-Up
+"dizziness, pale skin, headache",Iron Deficiency Anemia
+"fever, swollen lymph nodes, severe sore throat, painful swallowing",Strep Throat
+"weakness, dizziness, headache, pale skin",Iron Deficiency Anemia
+"dull headache, difficulty concentrating, scalp tenderness",Tension Headache
+"nasal congestion, sneezing, watery eyes, sore throat, runny nose",Common Cold
+"fatigue, dry cough, shortness of breath, rapid breathing",Asthma Flare-Up
+"dizziness, reduced urination, dark urine, excessive thirst, dry mouth",Dehydration
+"weakness, pale skin, difficulty concentrating, chronic fatigue, dizziness, cold hands and feet",Iron Deficiency Anemia
+"chronic fatigue, pale skin, weakness, dizziness",Iron Deficiency Anemia
+"body aches, high fever, fatigue, sore throat",Seasonal Influenza
+"cold hands and feet, chronic fatigue, shortness of breath, weakness",Iron Deficiency Anemia
+"nausea, fever, painful swallowing, swollen lymph nodes",Strep Throat
+"body aches, dry cough, fatigue, headache",Seasonal Influenza
+"dull headache, neck stiffness, scalp tenderness, shoulder tension, mild headache",Tension Headache
+"acid regurgitation, heartburn",Acid Reflux (GERD)
+"skin swelling, skin rash, burning skin, itchy skin, skin redness",Contact Dermatitis
+"shortness of breath, mucus production, chest discomfort",Acute Bronchitis
+"headache, fatigue, dry mouth, dark urine",Dehydration
+"chest discomfort, mild fever, mucus production, persistent cough",Acute Bronchitis
+"chest discomfort, persistent cough, mucus production",Acute Bronchitis
+"cloudy urine, frequent urination, burning urination, mild headache, pelvic pain, fatigue",Urinary Tract Infection
+"high fever, body aches, weakness, sore throat",Seasonal Influenza
+"nasal congestion, runny nose",Common Cold
+"diarrhea, vomiting",Viral Gastroenteritis
+"skin rash, itchy skin, skin redness",Contact Dermatitis
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"dizziness, difficulty sleeping, chest tightness, wheezing, dry cough",Asthma Flare-Up
+"nausea, mild fever, abdominal cramps, diarrhea",Viral Gastroenteritis
+"dull headache, scalp tenderness, neck stiffness",Tension Headache
+"runny nose, itchy eyes, sneezing",Allergic Rhinitis
+"dizziness, nausea, throbbing headache, sensitivity to light",Migraine
+"thick nasal discharge, facial pain, mild fever, sinus pressure, nasal congestion",Acute Sinusitis
+"fatigue, high fever, headache, weakness",Seasonal Influenza
+"body aches, high fever, chills, sore throat, fatigue",Seasonal Influenza
+"persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"nausea, fatigue, vomiting, loss of appetite",Viral Gastroenteritis
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"itchy skin, diarrhea, abdominal cramps, dehydration, nausea",Viral Gastroenteritis
+"sinus pressure, thick nasal discharge, nasal congestion",Acute Sinusitis
+"sneezing, nasal congestion, watery eyes",Allergic Rhinitis
+"heartburn, chest burning, sour taste, bloating",Acid Reflux (GERD)
+"fatigue, sensitivity to light, nausea",Migraine
+"chest discomfort, persistent cough, wheezing",Acute Bronchitis
+"scalp tenderness, shoulder tension, neck stiffness, difficulty concentrating, dull headache",Tension Headache
+"dry cough, wheezing, chest tightness, fatigue, difficulty sleeping, shortness of breath",Asthma Flare-Up
+"body aches, fatigue, nausea, sore throat, headache",Seasonal Influenza
+"pale skin, difficulty concentrating, dizziness",Iron Deficiency Anemia
+"abdominal cramps, nausea",Viral Gastroenteritis
+"high fever, body aches, persistent cough, chills, fatigue",Seasonal Influenza
+"body aches, dry cough, chills",Seasonal Influenza
+"pale skin, chronic fatigue, weakness, shortness of breath",Iron Deficiency Anemia
+"skin rash, burning skin, skin redness, itchy skin",Contact Dermatitis
+"nasal congestion, headache, runny nose, postnasal drip, sneezing, itchy eyes",Allergic Rhinitis
+"sneezing, itchy eyes, runny nose, watery eyes",Allergic Rhinitis
+"nausea, throbbing headache, cloudy urine",Migraine
+"mucus production, chest discomfort, shortness of breath",Acute Bronchitis
+"runny nose, itchy eyes, fatigue, watery eyes, postnasal drip, reduced sense of smell",Allergic Rhinitis
+"throbbing headache, nausea, sensitivity to light",Migraine
+"dry mouth, dizziness, reduced urination",Dehydration
+"loss of appetite, fever, severe sore throat, swollen lymph nodes, painful swallowing",Strep Throat
+"excessive thirst, dizziness, headache, dry mouth",Dehydration
+"dry cough, shortness of breath",Asthma Flare-Up
+"chronic fatigue, weakness, chest burning, pale skin, dizziness",Iron Deficiency Anemia
+"itchy eyes, runny nose, watery eyes, sneezing, itchy throat",Allergic Rhinitis
+"heartburn, acid regurgitation, chest burning, loss of appetite",Acid Reflux (GERD)
+"body aches, nausea, diarrhea, mild fever",Viral Gastroenteritis
+"shortness of breath, runny nose, sneezing, mild cough, sore throat",Common Cold
+"difficulty concentrating, shortness of breath, dizziness, pale skin",Iron Deficiency Anemia
+"dry cough, fatigue, shortness of breath, chest tightness, rapid breathing",Asthma Flare-Up
+"fatigue, shortness of breath, dry cough",Asthma Flare-Up
+"sinus pressure, thick nasal discharge",Acute Sinusitis
+"fatigue, watery eyes, itchy eyes",Allergic Rhinitis
+"persistent cough, chest discomfort, mucus production, shortness of breath, wheezing",Acute Bronchitis
+"scalp tenderness, fatigue, neck stiffness, shoulder tension, dull headache",Tension Headache
+"sensitivity to sound, throbbing headache, nausea, sensitivity to light",Migraine
+"painful swallowing, swollen lymph nodes, severe sore throat",Strep Throat
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"sore throat, runny nose, nasal congestion, sneezing",Common Cold
+"fever, swollen lymph nodes, severe sore throat",Strep Throat
+"high fever, chills, body aches",Seasonal Influenza
+"dizziness, dark urine, excessive thirst, dry mouth",Dehydration
+"difficulty sleeping, shortness of breath, chest tightness, wheezing, dry cough",Asthma Flare-Up
+"swollen lymph nodes, loss of appetite, nausea, severe sore throat",Strep Throat
+"nausea, loss of appetite, painful swallowing, swollen lymph nodes",Strep Throat
+"dizziness, pale skin, chronic fatigue",Iron Deficiency Anemia
+"excessive thirst, dark urine",Dehydration
+"swollen lymph nodes, fever, painful swallowing, severe sore throat, headache, loss of appetite",Strep Throat
+"chest discomfort, heartburn, acid regurgitation, chest burning",Acid Reflux (GERD)
+"mild fever, cloudy urine, pelvic pain, burning urination, frequent urination",Urinary Tract Infection
+"dry cough, wheezing, difficulty sleeping",Asthma Flare-Up
+"burning urination, pelvic pain, frequent urination",Urinary Tract Infection
+"fatigue, weakness, dark urine, dizziness, dry mouth, excessive thirst",Dehydration
+"burning skin, skin rash, skin redness, skin swelling",Contact Dermatitis
+"sensitivity to light, throbbing headache, nausea",Migraine
+"dull headache, scalp tenderness",Tension Headache
+"shortness of breath, rapid breathing, chest tightness, wheezing",Asthma Flare-Up
+"itchy skin, skin rash, burning skin",Contact Dermatitis
+"thick nasal discharge, facial pain, nasal congestion, sinus pressure",Acute Sinusitis
+"fatigue, sore throat, body aches, chills, high fever",Seasonal Influenza
+"acid regurgitation, chest burning, heartburn",Acid Reflux (GERD)
+"headache, weakness, dry mouth, dizziness",Dehydration
+"pale skin, weakness, cold hands and feet",Iron Deficiency Anemia
+"watery eyes, postnasal drip, sneezing",Allergic Rhinitis
+"mucus production, chest discomfort, persistent cough",Acute Bronchitis
+"thick nasal discharge, facial pain",Acute Sinusitis
+"persistent cough, mild fever, chest discomfort, mucus production, wheezing",Acute Bronchitis
+"headache, fatigue, severe sore throat, painful swallowing",Strep Throat
+"runny nose, watery eyes, fatigue, itchy throat, itchy eyes",Allergic Rhinitis
+"skin rash, skin redness",Contact Dermatitis
+"abdominal cramps, diarrhea, vomiting, nausea",Viral Gastroenteritis
+"nausea, dizziness, sensitivity to light, throbbing headache",Migraine
+"diarrhea, nausea, vomiting, abdominal cramps, loss of appetite",Viral Gastroenteritis
+"nasal congestion, sinus pressure, facial pain",Acute Sinusitis
+"sore throat, chills, high fever, fatigue, body aches",Seasonal Influenza
+"mild fever, mucus production, chest discomfort, fatigue",Acute Bronchitis
+"urgency to urinate, frequent urination, pelvic pain, burning urination, cloudy urine",Urinary Tract Infection
+"sore throat, watery eyes, body aches, runny nose, mild cough",Common Cold
+"headache, shortness of breath, pale skin, weakness",Iron Deficiency Anemia
+"throbbing headache, sensitivity to sound, sensitivity to light, severe sore throat",Migraine
+"wheezing, mucus production, persistent cough, chest discomfort",Acute Bronchitis
+"shortness of breath, difficulty sleeping, rapid breathing, wheezing, chest tightness",Asthma Flare-Up
+"persistent cough, chest discomfort",Acute Bronchitis
+"itchy skin, skin rash, burning skin, skin swelling",Contact Dermatitis
+"skin rash, skin redness, itchy skin",Contact Dermatitis
+"dizziness, excessive thirst, reduced urination",Dehydration
+"reduced urination, dark urine, dry mouth, chest burning",Dehydration
+"painful swallowing, swollen lymph nodes, fever, severe sore throat",Strep Throat
+"severe sore throat, swollen lymph nodes",Strep Throat
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"wheezing, difficulty sleeping, shortness of breath, rapid breathing, dry cough",Asthma Flare-Up
+"itchy throat, itchy eyes, watery eyes, postnasal drip, sneezing, runny nose",Allergic Rhinitis
+"dizziness, excessive thirst, dark urine, headache, dry mouth",Dehydration
+"mild fever, frequent urination, cloudy urine, burning urination",Urinary Tract Infection
+"diarrhea, nausea, mild fever, loss of appetite",Viral Gastroenteritis
+"postnasal drip, runny nose, nasal congestion, itchy eyes, sneezing",Allergic Rhinitis
+"thick nasal discharge, facial pain, headache, mild fever, nasal congestion",Acute Sinusitis
+"dry patches, skin redness, skin rash, skin swelling, itchy skin",Contact Dermatitis
+"mild headache, chest burning, heartburn, dry cough",Acid Reflux (GERD)
+"nausea, dull headache, scalp tenderness, shoulder tension, neck stiffness",Tension Headache
+"persistent cough, fatigue, chest discomfort, mucus production, shortness of breath, chest tightness",Acute Bronchitis
+"watery eyes, sneezing, runny nose, itchy eyes",Allergic Rhinitis
+"scalp tenderness, neck stiffness, mild headache, fatigue, dull headache",Tension Headache
+"fatigue, nausea, sensitivity to sound, throbbing headache, sensitivity to light",Migraine
+"thick nasal discharge, nasal congestion, sinus pressure, facial pain",Acute Sinusitis
+"mucus production, shortness of breath, persistent cough, dry patches",Acute Bronchitis
+"wheezing, shortness of breath, reduced sense of smell, mucus production, persistent cough",Acute Bronchitis
+"fatigue, high fever, body aches",Seasonal Influenza
+"shortness of breath, dry cough, difficulty sleeping, wheezing",Asthma Flare-Up
+"watery eyes, sneezing, itchy eyes",Allergic Rhinitis
+"heartburn, chest burning",Acid Reflux (GERD)
+"sensitivity to sound, diarrhea, dehydration, nausea, abdominal cramps, loss of appetite",Viral Gastroenteritis
+"acid regurgitation, heartburn, chest burning",Acid Reflux (GERD)
+"chronic fatigue, weakness, dizziness, shortness of breath",Iron Deficiency Anemia
+"dry mouth, dark urine, dizziness, excessive thirst, reduced urination",Dehydration
+"sensitivity to light, sensitivity to sound, throbbing headache, dizziness",Migraine
+"skin redness, itchy skin",Contact Dermatitis
+"nausea, blurred vision, sensitivity to light, throbbing headache, fatigue",Migraine
+"chest burning, heartburn, acid regurgitation",Acid Reflux (GERD)
+"dry mouth, weakness, excessive thirst",Dehydration
+"scalp tenderness, neck stiffness, dull headache, mild headache",Tension Headache
+"body aches, fatigue, high fever, headache, chills, sore throat",Seasonal Influenza
+"rapid breathing, dry cough, wheezing, chest tightness, shortness of breath",Asthma Flare-Up
+"fatigue, sore throat, weakness, body aches",Seasonal Influenza
+"mild headache, nasal congestion, runny nose, sore throat",Common Cold
+"acid regurgitation, bloating, chest burning",Acid Reflux (GERD)
+"headache, excessive thirst, dizziness",Dehydration
+"scalp tenderness, dull headache",Tension Headache
+"nasal congestion, sinus pressure, mild fever",Acute Sinusitis
+"pelvic pain, cloudy urine, frequent urination, mild headache",Urinary Tract Infection
+"skin redness, skin rash, itchy skin, burning skin",Contact Dermatitis
+"chest burning, heartburn, acid regurgitation",Acid Reflux (GERD)
+"dull headache, scalp tenderness, difficulty concentrating",Tension Headache
+"watery eyes, itchy eyes, runny nose, sneezing, fatigue",Allergic Rhinitis
+"sneezing, sore throat, mild cough, headache",Common Cold
+"abdominal cramps, fatigue, dehydration, diarrhea",Viral Gastroenteritis
+"neck stiffness, fatigue, dull headache, difficulty concentrating, scalp tenderness",Tension Headache
+"itchy skin, skin redness, skin rash",Contact Dermatitis
+"nasal congestion, facial pain, sinus pressure, thick nasal discharge",Acute Sinusitis
+"thick nasal discharge, sinus pressure, facial pain, postnasal drip, nasal congestion, dry cough",Acute Sinusitis
+"neck stiffness, dull headache, scalp tenderness, fatigue, difficulty concentrating",Tension Headache
+"sore throat, nasal congestion, sneezing",Common Cold
+"watery eyes, sneezing, runny nose, itchy eyes",Allergic Rhinitis
+"frequent urination, urgency to urinate, pelvic pain",Urinary Tract Infection
+"mild fever, mucus production, fatigue, persistent cough, chest discomfort",Acute Bronchitis
+"skin swelling, rapid breathing, chest tightness, wheezing, fatigue",Asthma Flare-Up
+"fatigue, watery eyes, sneezing, sore throat",Common Cold
+"chest burning, heartburn, acid regurgitation",Acid Reflux (GERD)
+"dizziness, pale skin, chronic fatigue",Iron Deficiency Anemia
+"nasal congestion, fatigue, runny nose, watery eyes",Allergic Rhinitis
+"sensitivity to light, nausea, throbbing headache",Migraine
+"thick nasal discharge, facial pain",Acute Sinusitis
+"dizziness, reduced urination, excessive thirst, fatigue, dark urine",Dehydration
+"dizziness, excessive thirst",Dehydration
+"runny nose, sneezing",Allergic Rhinitis
+"skin redness, skin swelling, itchy skin, skin rash",Contact Dermatitis
+"acid regurgitation, heartburn, chest burning",Acid Reflux (GERD)
+"neck stiffness, difficulty sleeping, difficulty concentrating, dull headache",Tension Headache
+"swollen lymph nodes, nausea, fever",Strep Throat
+"sensitivity to light, nausea, blurred vision, throbbing headache",Migraine
+"dark urine, excessive thirst, weakness, dizziness",Dehydration
+"facial pain, thick nasal discharge, nasal congestion, sinus pressure",Acute Sinusitis
+"wheezing, shortness of breath, chest tightness",Asthma Flare-Up
+"dry mouth, excessive thirst, reduced urination, dizziness, weakness, dark urine",Dehydration
+"throbbing headache, sensitivity to light",Migraine
+"body aches, fatigue, dry cough, headache, high fever",Seasonal Influenza
+"high fever, weakness, body aches, headache, fatigue",Seasonal Influenza
+"heartburn, painful swallowing, chest burning, acid regurgitation",Acid Reflux (GERD)
+"sneezing, runny nose, shortness of breath",Allergic Rhinitis
+"chronic fatigue, weakness, pale skin, shortness of breath",Iron Deficiency Anemia
+"itchy throat, sneezing, runny nose, itchy eyes, watery eyes",Allergic Rhinitis
+"thick nasal discharge, reduced sense of smell, headache, facial pain, nasal congestion, scalp tenderness",Acute Sinusitis
+"itchy skin, skin redness, skin rash",Contact Dermatitis
+"heartburn, chest burning",Acid Reflux (GERD)
+"mild cough, sore throat, nasal congestion, runny nose, watery eyes",Common Cold
+"frequent urination, cloudy urine, burning urination",Urinary Tract Infection
+"mild headache, sneezing, nasal congestion, sore throat, watery eyes, runny nose",Common Cold
+"acid regurgitation, dry cough, chest burning",Acid Reflux (GERD)
+"fatigue, mild fever, chest tightness, shortness of breath",Asthma Flare-Up
+"scalp tenderness, fatigue, dull headache",Tension Headache
+"watery eyes, heartburn, chest burning, acid regurgitation",Acid Reflux (GERD)
+"chest tightness, dry cough, wheezing, difficulty sleeping, shortness of breath",Asthma Flare-Up
+"headache, loss of appetite, painful swallowing, fever",Strep Throat
+"bloating, mucus production, chest discomfort, wheezing, persistent cough",Acute Bronchitis
+"fatigue, dark urine, abdominal cramps, vomiting, loss of appetite, diarrhea",Viral Gastroenteritis
+"bloating, dry cough, acid regurgitation, heartburn, chest burning",Acid Reflux (GERD)
+"skin swelling, skin redness, skin rash",Contact Dermatitis
+"thick nasal discharge, facial pain, nasal congestion, sinus pressure",Acute Sinusitis
+"skin rash, skin redness",Contact Dermatitis
+"dry cough, chest tightness, difficulty sleeping, shortness of breath, wheezing",Asthma Flare-Up
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"facial pain, nasal congestion, postnasal drip",Acute Sinusitis
+"pelvic pain, difficulty concentrating, urgency to urinate, fatigue, burning urination",Urinary Tract Infection
+"dark urine, excessive thirst",Dehydration
+"nausea, blurred vision, sensitivity to light",Migraine
+"facial pain, mild fever, sinus pressure, reduced sense of smell",Acute Sinusitis
+"dizziness, fatigue, sensitivity to light, throbbing headache, nausea",Migraine
+"frequent urination, urgency to urinate, burning urination",Urinary Tract Infection
+"burning urination, pelvic pain",Urinary Tract Infection
+"painful swallowing, fatigue, severe sore throat",Strep Throat
+"dry mouth, fatigue, dizziness, reduced urination",Dehydration
+"chest burning, heartburn, painful swallowing, bloating",Acid Reflux (GERD)
+"loss of appetite, thick nasal discharge, sinus pressure",Acute Sinusitis
+"chest burning, heartburn, acid regurgitation, dry cough, burning skin",Acid Reflux (GERD)
+"fatigue, chills, headache, high fever",Seasonal Influenza
+"sneezing, watery eyes, fatigue",Allergic Rhinitis
+"sensitivity to light, nausea, sensitivity to sound, fatigue",Migraine
+"diarrhea, dehydration, vomiting, abdominal cramps, nausea",Viral Gastroenteritis
+"nausea, vomiting, abdominal cramps, dehydration, diarrhea, mild fever",Viral Gastroenteritis
+"dizziness, chronic fatigue, weakness, pale skin",Iron Deficiency Anemia
+"body aches, chills, fatigue",Seasonal Influenza
+"wheezing, chest tightness",Asthma Flare-Up
+"acid regurgitation, chest burning, heartburn, dry cough",Acid Reflux (GERD)
+"nasal congestion, sinus pressure, headache",Acute Sinusitis
+"wheezing, fatigue, persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"neck stiffness, difficulty concentrating, mild headache, itchy throat, dull headache, scalp tenderness",Tension Headache
+"fatigue, high fever, sore throat, body aches",Seasonal Influenza
+"runny nose, fatigue, mild cough, nasal congestion, sore throat, sneezing",Common Cold
+"severe sore throat, painful swallowing, fever, nausea, fatigue, swollen lymph nodes",Strep Throat
+"chest burning, sour taste, acid regurgitation",Acid Reflux (GERD)
+"urgency to urinate, burning urination, pelvic pain, cloudy urine",Urinary Tract Infection
+"skin redness, itchy skin",Contact Dermatitis
+"pelvic pain, mild fever, burning urination, frequent urination",Urinary Tract Infection
+"high fever, headache, body aches, chills, fatigue",Seasonal Influenza
+"dry mouth, dark urine",Dehydration
+"mucus production, persistent cough",Acute Bronchitis
+"fatigue, neck stiffness, scalp tenderness, shoulder tension",Tension Headache
+"severe sore throat, swollen lymph nodes, loss of appetite, nausea",Strep Throat
+"runny nose, nasal congestion",Common Cold
+"reduced sense of smell, thick nasal discharge, itchy eyes, sinus pressure, nasal congestion, facial pain",Acute Sinusitis
+"frequent urination, urgency to urinate, burning urination",Urinary Tract Infection
+"fever, swollen lymph nodes",Strep Throat
+"nasal congestion, mild cough, runny nose, sneezing, fatigue, sore throat",Common Cold
+"fatigue, nausea, mucus production, sensitivity to light, dizziness",Migraine
+"reduced sense of smell, facial pain, nasal congestion, thick nasal discharge, sinus pressure, mild fever",Acute Sinusitis
+"swollen lymph nodes, headache, fever, painful swallowing",Strep Throat
+"chills, high fever, dry cough, fatigue, body aches",Seasonal Influenza
+"dull headache, scalp tenderness, mild headache, fatigue, neck stiffness",Tension Headache
+"scalp tenderness, dull headache, neck stiffness",Tension Headache
+"sensitivity to light, nausea",Migraine
+"persistent cough, chest discomfort",Acute Bronchitis
+"nausea, fever, painful swallowing",Strep Throat
+"nausea, diarrhea, mild fever, vomiting",Viral Gastroenteritis
+"neck stiffness, cold hands and feet, dull headache, scalp tenderness",Tension Headache
+"acid regurgitation, heartburn, chest burning",Acid Reflux (GERD)
+"difficulty concentrating, fatigue, dull headache, neck stiffness",Tension Headache
+"dry cough, chest burning, heartburn, acid regurgitation",Acid Reflux (GERD)
+"diarrhea, abdominal cramps",Viral Gastroenteritis
+"nasal congestion, facial pain, reduced sense of smell",Acute Sinusitis
+"burning skin, skin rash, itchy skin, skin redness",Contact Dermatitis
+"fatigue, high fever, weakness, sore throat, body aches, chills",Seasonal Influenza
+"dry cough, wheezing",Asthma Flare-Up
+"wheezing, shortness of breath, persistent cough, chest discomfort, mucus production",Acute Bronchitis
+"sneezing, mild cough, nasal congestion",Common Cold
+"dry mouth, dark urine, excessive thirst",Dehydration
+"pale skin, chronic fatigue, difficulty concentrating",Iron Deficiency Anemia
+"nausea, throbbing headache, sensitivity to light",Migraine
+"urgency to urinate, pelvic pain, frequent urination, burning urination",Urinary Tract Infection
+"body aches, chills, weakness, vomiting",Seasonal Influenza
+"neck stiffness, scalp tenderness, dull headache, fatigue, difficulty concentrating",Tension Headache
+"fatigue, headache, chills, high fever, body aches, dry cough",Seasonal Influenza
+"burning urination, frequent urination, wheezing, pelvic pain",Urinary Tract Infection
+"burning urination, cloudy urine, frequent urination",Urinary Tract Infection
+"neck stiffness, shoulder tension, dull headache, pelvic pain, difficulty concentrating",Tension Headache
+"postnasal drip, nasal congestion, thick nasal discharge",Acute Sinusitis
+"sore throat, sneezing",Common Cold
+"nasal congestion, sneezing, runny nose, sore throat",Common Cold
+"shortness of breath, chest discomfort, mucus production, fatigue, persistent cough",Acute Bronchitis
+"nasal congestion, sneezing, chills, fatigue, runny nose",Common Cold
+"dry cough, fatigue, high fever, chills, weakness",Seasonal Influenza
+"scalp tenderness, dull headache, neck stiffness, mild headache",Tension Headache
+"itchy eyes, nasal congestion, itchy throat, runny nose, watery eyes, sneezing",Allergic Rhinitis
+"fever, painful swallowing",Strep Throat
+"watery eyes, sneezing, itchy throat",Allergic Rhinitis
+"dull headache, neck stiffness, scalp tenderness",Tension Headache
+"dizziness, dark urine",Dehydration
+"severe sore throat, loss of appetite, painful swallowing, headache, fever",Strep Throat
+"reduced urination, dry mouth, headache, dizziness",Dehydration
+"sore throat, fatigue, sneezing",Common Cold
+"nasal congestion, sore throat",Common Cold
+"chest burning, heartburn, bloating, painful swallowing",Acid Reflux (GERD)
+"nasal congestion, sneezing, sore throat",Common Cold
+"chest discomfort, persistent cough, mucus production, shortness of breath",Acute Bronchitis
+"nasal congestion, facial pain, sinus pressure, mild fever, thick nasal discharge",Acute Sinusitis
+"frequent urination, pelvic pain, burning urination",Urinary Tract Infection
+"severe sore throat, fever, painful swallowing, swollen lymph nodes",Strep Throat
+"fatigue, high fever, weakness, body aches, chills, reduced urination",Seasonal Influenza
+"pelvic pain, frequent urination, burning urination, rapid breathing, cloudy urine",Urinary Tract Infection
+"chronic fatigue, weakness, pale skin, headache",Iron Deficiency Anemia
+"burning urination, frequent urination, fatigue, pelvic pain",Urinary Tract Infection
+"sour taste, heartburn, acid regurgitation",Acid Reflux (GERD)
+"shortness of breath, rapid breathing, difficulty sleeping, dry cough, chest tightness, wheezing",Asthma Flare-Up
+"acid regurgitation, chest burning, heartburn",Acid Reflux (GERD)
+"mild headache, sneezing, watery eyes, runny nose, nasal congestion",Common Cold
+"frequent urination, burning urination, pelvic pain",Urinary Tract Infection
+"persistent cough, mucus production, fatigue, chest discomfort",Acute Bronchitis
+"weakness, dizziness, fatigue, excessive thirst, dark urine",Dehydration
+"diarrhea, mild fever, nausea, vomiting",Viral Gastroenteritis
+"dry patches, itchy skin, skin swelling, skin redness",Contact Dermatitis
+"mild cough, sore throat, nasal congestion, mild headache, runny nose",Common Cold
+"dizziness, cold hands and feet, weakness",Iron Deficiency Anemia
+"neck stiffness, scalp tenderness",Tension Headache
+"dull headache, scalp tenderness, fatigue",Tension Headache
+"painful swallowing, headache, swollen lymph nodes, fever, nausea, severe sore throat",Strep Throat
+"wheezing, mild fever, persistent cough, mucus production, chest discomfort",Acute Bronchitis
+"sensitivity to light, mild fever, dizziness, throbbing headache, sensitivity to sound",Migraine
+"fatigue, sneezing, runny nose, watery eyes",Allergic Rhinitis
+"burning urination, nausea, frequent urination, fatigue",Urinary Tract Infection
+"nasal congestion, runny nose, sneezing, sore throat",Common Cold
+"reduced urination, excessive thirst, fatigue, dry mouth, dizziness, dark urine",Dehydration
+"mild fever, burning urination, pelvic pain, frequent urination, chest discomfort",Urinary Tract Infection
+"chills, body aches, weakness, fatigue, high fever, dry cough",Seasonal Influenza
+"throbbing headache, nausea",Migraine
+"painful swallowing, severe sore throat, fever, swollen lymph nodes",Strep Throat
+"difficulty concentrating, chronic fatigue, cold hands and feet, dizziness, pale skin",Iron Deficiency Anemia
+"abdominal cramps, diarrhea, mild cough",Viral Gastroenteritis
+"fatigue, nausea, throbbing headache, sensitivity to sound, sensitivity to light",Migraine
+"nasal congestion, thick nasal discharge",Acute Sinusitis
+"dull headache, scalp tenderness",Tension Headache
+"chills, high fever, dry cough, body aches",Seasonal Influenza
+"painful swallowing, chest burning, dry cough, heartburn",Acid Reflux (GERD)
+"sneezing, sore throat, watery eyes",Common Cold
+"skin swelling, acid regurgitation, itchy skin, skin rash, skin redness, dry patches",Contact Dermatitis
+"sensitivity to light, nausea, throbbing headache, dull headache",Migraine
+"throbbing headache, nausea, dizziness",Migraine
+"dry patches, skin rash, skin redness, itchy skin",Contact Dermatitis
+"postnasal drip, watery eyes, sneezing, runny nose, itchy eyes",Allergic Rhinitis
+"burning skin, skin rash, skin redness",Contact Dermatitis
+"shortness of breath, wheezing, chest tightness, dry cough, difficulty sleeping",Asthma Flare-Up
+"throbbing headache, fatigue, reduced sense of smell, nausea, sensitivity to light",Migraine
+"mucus production, mild fever, chest discomfort, dry mouth, shortness of breath, persistent cough",Acute Bronchitis
+"cold hands and feet, pale skin, dizziness, chronic fatigue, weakness",Iron Deficiency Anemia
+"sneezing, watery eyes, runny nose",Allergic Rhinitis
+"burning urination, fatigue, pelvic pain, mild fever",Urinary Tract Infection
+"diarrhea, loss of appetite, vomiting, nausea, fatigue",Viral Gastroenteritis
+"body aches, high fever, chills, fatigue",Seasonal Influenza
+"sore throat, dry cough, body aches, fatigue, chills",Seasonal Influenza
+"itchy skin, skin swelling, skin rash",Contact Dermatitis
+"dry cough, rapid breathing, fatigue, wheezing",Asthma Flare-Up
+"chest discomfort, persistent cough, shortness of breath, mucus production, mild fever",Acute Bronchitis
+"chronic fatigue, dizziness, pale skin",Iron Deficiency Anemia
+"burning urination, pelvic pain, cloudy urine, frequent urination",Urinary Tract Infection
+"thick nasal discharge, nasal congestion",Acute Sinusitis
+"fatigue, blurred vision, nausea, throbbing headache",Migraine
+"pale skin, cold hands and feet, shortness of breath, dizziness, chronic fatigue",Iron Deficiency Anemia
+"chills, headache, body aches, high fever",Seasonal Influenza
+"nasal congestion, watery eyes, itchy eyes, runny nose, sneezing",Allergic Rhinitis
+"sore throat, runny nose",Common Cold
+"mild cough, sneezing, nasal congestion, runny nose",Common Cold
+"throbbing headache, severe sore throat, painful swallowing, swollen lymph nodes, nausea",Strep Throat
+"scalp tenderness, neck stiffness",Tension Headache
+"itchy skin, burning skin, skin redness, skin swelling",Contact Dermatitis
+"painful swallowing, fever, headache, swollen lymph nodes, severe sore throat",Strep Throat
+"chronic fatigue, pale skin",Iron Deficiency Anemia
+"nasal congestion, thick nasal discharge, mild fever, facial pain",Acute Sinusitis
+"fatigue, severe sore throat, swollen lymph nodes, headache, bloating, fever",Strep Throat
+"persistent cough, mild fever, chest discomfort",Acute Bronchitis
+"chronic fatigue, shortness of breath, weakness, pale skin, dizziness",Iron Deficiency Anemia
+"mild fever, burning urination, fatigue, frequent urination, pelvic pain",Urinary Tract Infection
+"pelvic pain, fatigue, burning urination, painful swallowing, urgency to urinate, frequent urination",Urinary Tract Infection
+"dry cough, heartburn, painful swallowing, chest burning",Acid Reflux (GERD)
+"high fever, chills, weakness, headache, burning urination",Seasonal Influenza
+"sore throat, sneezing, nasal congestion",Common Cold
+"persistent cough, chest discomfort, mild fever, mucus production",Acute Bronchitis

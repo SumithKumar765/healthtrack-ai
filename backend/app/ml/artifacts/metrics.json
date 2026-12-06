@@ -1,0 +1,26 @@
+{
+  "selected_model": "LogisticRegression",
+  "dataset_rows": 900,
+  "num_conditions": 15,
+  "vocabulary_size": 791,
+  "benchmarks": {
+    "LogisticRegression": {
+      "cv_macro_f1_mean": 0.9904,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_top3_accuracy": 1.0
+    },
+    "MultinomialNB": {
+      "cv_macro_f1_mean": 0.9918,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "test_top3_accuracy": 1.0
+    },
+    "RandomForest": {
+      "cv_macro_f1_mean": 0.9861,
+      "test_accuracy": 0.9944,
+      "test_macro_f1": 0.9944,
+      "test_top3_accuracy": 1.0
+    }
+  }
+}

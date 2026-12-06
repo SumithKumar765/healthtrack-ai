@@ -1,0 +1,219 @@
+{
+  "Common Cold": {
+    "description": "A mild viral infection of the upper respiratory tract.",
+    "next_step": "Rest, stay hydrated, and use over-the-counter symptom relief. Consult a doctor if symptoms last over 10 days.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "fatigue",
+      "mild cough",
+      "mild headache",
+      "nasal congestion",
+      "runny nose",
+      "sneezing",
+      "sore throat",
+      "watery eyes"
+    ]
+  },
+  "Seasonal Influenza": {
+    "description": "A contagious respiratory illness caused by influenza viruses.",
+    "next_step": "Rest, drink plenty of fluids, and contact a healthcare provider early if symptoms are severe.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "body aches",
+      "chills",
+      "dry cough",
+      "fatigue",
+      "headache",
+      "high fever",
+      "sore throat",
+      "weakness"
+    ]
+  },
+  "Migraine": {
+    "description": "A neurological condition causing intense, often one-sided headaches.",
+    "next_step": "Rest in a quiet, dark room and consult a doctor for recurring episodes or preventive options.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "blurred vision",
+      "dizziness",
+      "fatigue",
+      "nausea",
+      "sensitivity to light",
+      "sensitivity to sound",
+      "throbbing headache"
+    ]
+  },
+  "Tension Headache": {
+    "description": "The most common headache type, often linked to stress or muscle strain.",
+    "next_step": "Try rest, hydration, gentle neck stretches, and stress management.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "difficulty concentrating",
+      "dull headache",
+      "fatigue",
+      "mild headache",
+      "neck stiffness",
+      "scalp tenderness",
+      "shoulder tension"
+    ]
+  },
+  "Allergic Rhinitis": {
+    "description": "An allergic response to airborne triggers such as pollen or dust mites.",
+    "next_step": "Avoid known triggers and consider discussing antihistamines or nasal sprays with a pharmacist or doctor.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "fatigue",
+      "itchy eyes",
+      "itchy throat",
+      "nasal congestion",
+      "postnasal drip",
+      "runny nose",
+      "sneezing",
+      "watery eyes"
+    ]
+  },
+  "Acute Sinusitis": {
+    "description": "Inflammation of the sinus cavities, often following a viral cold.",
+    "next_step": "Use saline nasal rinses and steam inhalation; see a clinician if facial pain worsens or lasts over 10 days.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "facial pain",
+      "headache",
+      "mild fever",
+      "nasal congestion",
+      "postnasal drip",
+      "reduced sense of smell",
+      "sinus pressure",
+      "thick nasal discharge"
+    ]
+  },
+  "Strep Throat": {
+    "description": "A bacterial infection of the throat and tonsils.",
+    "next_step": "Schedule a prompt medical visit for a rapid strep test, as bacterial infections may require antibiotics.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "fatigue",
+      "fever",
+      "headache",
+      "loss of appetite",
+      "nausea",
+      "painful swallowing",
+      "severe sore throat",
+      "swollen lymph nodes"
+    ]
+  },
+  "Acute Bronchitis": {
+    "description": "Inflammation of the bronchial tubes carrying air to the lungs.",
+    "next_step": "Rest, hydrate, and avoid smoke. Seek medical care if breathing becomes difficult or fever is high.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "chest discomfort",
+      "fatigue",
+      "mild fever",
+      "mucus production",
+      "persistent cough",
+      "shortness of breath",
+      "wheezing"
+    ]
+  },
+  "Asthma Flare-Up": {
+    "description": "Narrowing and swelling of the airways that restricts airflow.",
+    "next_step": "Follow your asthma action plan and seek prompt medical care if shortness of breath does not improve.",
+    "urgency": "Seek Care",
+    "known_symptoms": [
+      "chest tightness",
+      "difficulty sleeping",
+      "dry cough",
+      "fatigue",
+      "rapid breathing",
+      "shortness of breath",
+      "wheezing"
+    ]
+  },
+  "Viral Gastroenteritis": {
+    "description": "An intestinal infection often referred to as stomach flu.",
+    "next_step": "Focus on small, frequent sips of oral rehydration fluids. Seek care if unable to keep fluids down.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "abdominal cramps",
+      "dehydration",
+      "diarrhea",
+      "fatigue",
+      "loss of appetite",
+      "mild fever",
+      "nausea",
+      "vomiting"
+    ]
+  },
+  "Acid Reflux (GERD)": {
+    "description": "Stomach acid frequently flowing back into the esophagus.",
+    "next_step": "Avoid large late-night meals and trigger foods; consult a doctor if symptoms occur more than twice a week.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "acid regurgitation",
+      "bloating",
+      "chest burning",
+      "dry cough",
+      "heartburn",
+      "painful swallowing",
+      "sour taste"
+    ]
+  },
+  "Urinary Tract Infection": {
+    "description": "An infection in any part of the urinary system, most often the bladder.",
+    "next_step": "Increase water intake and consult a healthcare provider promptly for a urine test and targeted treatment.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "burning urination",
+      "cloudy urine",
+      "fatigue",
+      "frequent urination",
+      "mild fever",
+      "pelvic pain",
+      "urgency to urinate"
+    ]
+  },
+  "Iron Deficiency Anemia": {
+    "description": "A condition where low iron levels reduce oxygen delivery in the blood.",
+    "next_step": "Request a routine blood test (CBC and ferritin) from your doctor before starting supplements.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "chronic fatigue",
+      "cold hands and feet",
+      "difficulty concentrating",
+      "dizziness",
+      "headache",
+      "pale skin",
+      "shortness of breath",
+      "weakness"
+    ]
+  },
+  "Dehydration": {
+    "description": "Occurs when the body loses more fluids than it takes in.",
+    "next_step": "Drink water or electrolyte solutions steadily. Seek urgent care for confusion or fainting.",
+    "urgency": "Moderate",
+    "known_symptoms": [
+      "dark urine",
+      "dizziness",
+      "dry mouth",
+      "excessive thirst",
+      "fatigue",
+      "headache",
+      "reduced urination",
+      "weakness"
+    ]
+  },
+  "Contact Dermatitis": {
+    "description": "Localized skin inflammation triggered by direct contact with an irritant or allergen.",
+    "next_step": "Wash the area gently, avoid the suspected trigger, and consult a doctor if the rash spreads or blisters.",
+    "urgency": "Low",
+    "known_symptoms": [
+      "burning skin",
+      "dry patches",
+      "itchy skin",
+      "skin rash",
+      "skin redness",
+      "skin swelling"
+    ]
+  }
+}
